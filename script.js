@@ -579,7 +579,7 @@ function gantiLembar(arah) {
 
 // ================== UMUR ==================
 
-const birthDate = new Date("2008-05-15T12:00:00");
+const birthDate = new Date("2008-06-03T12:00:00");
 
 let intervalUmur;
 
